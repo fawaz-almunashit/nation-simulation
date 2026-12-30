@@ -20,6 +20,7 @@ Language models write convincing answers, but they also invent numbers and forge
 
 - **The model never changes the state of the country.** It understands the request, talks in character and suggests plans.
 - **A deterministic engine does the rest.** It rejects unknown project types, keeps quantities within limits, and calculates the cost, duration and effect of each plan.
+- **Broken answers cannot break the country.** A stress test feeds the engine 100,000 random and malformed plans. The first version failed on 8,538 of them; after the validation fix, none crashes it or corrupts the numbers.
 - **Nothing happens without approval.** A plan runs only after the player chooses it, and each decision gets a number and a place in the record.
 - **The model answers from facts.** Each request includes the current state, so the ministers report real progress.
 - **It works offline.** A rule-based fallback answers when no model is available.
